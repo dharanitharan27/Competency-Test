@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Nostr Like Button Injector",
+  "version": "1.0",
+  "description": "Injects a Nostr Like button into X tweet pages",
+  "permissions": ["activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*/status/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["main.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

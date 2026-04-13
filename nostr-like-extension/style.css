@@ -1,0 +1,15 @@
+.nostr-like-btn {
+  margin-left: 10px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #536471;
+  background-color: transparent;
+  color: #1d9bf0;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nostr-like-btn:hover {
+  background-color: rgba(29, 155, 240, 0.1);
+}
